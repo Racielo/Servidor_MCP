@@ -1,0 +1,4 @@
+mi_mcp_server/
+__pycache__/
+*.pyc
+.env
